@@ -1,6 +1,6 @@
 # lead-magnet
 
-A focused Next.js landing page for capturing B2B leads — hero, benefits, email form, and API route ready to connect to your CRM or email provider.
+A focused Next.js landing page for capturing B2B leads: hero, benefits, email form, and an API route ready to connect to your CRM or email provider.
 
 ## Stack
 
@@ -18,19 +18,7 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-## GitHub
-
-Repository: `heath-gtm/lead-magnet`
-
-```bash
-# After renaming the repo on GitHub (Settings → Repository name → lead-magnet):
-git remote set-url origin https://github.com/heath-gtm/lead-magnet.git
-git push -u origin main
-```
-
-If the remote is still `Lead-Magnet`, rename it on GitHub first, then run the commands above.
-
-## lead capture
+## Lead capture
 
 Submissions POST to `/api/leads`. By default, leads are logged to the server console. Edit `app/api/leads/route.ts` to send to Resend, HubSpot, Airtable, or your database.
 
@@ -58,4 +46,4 @@ components/
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
